@@ -10,6 +10,7 @@ dependencies = [
     "bento-mdf>=0.13.5",
     "bento-meta>=0.3.2",
     "pytest>=8.3.4",
+    "pydotenv>=0.0.7",
 ]
 
 [tool.uv]

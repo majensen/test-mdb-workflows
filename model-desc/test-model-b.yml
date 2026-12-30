@@ -56,9 +56,9 @@ PropDefinitions:
     Type: string
     Term:
       - Origin: caDSR
-        Code: "11221122"
+        Code: "14608610"
         Version: "1"
-        Value: "Participant Identifier in Study"
+        Value: "Subject Identifier List Text"
   race:
     Term:
       - Origin: caDSR

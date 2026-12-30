@@ -1,13 +1,14 @@
 import socket
 import subprocess
 import time
+from dotenv import load_dotenv
 from dataclasses import dataclass
 
 import pytest
 
 from test_mdb_workflows.run_minimdb import main as run_minimdb
 
-
+load_dotenv()
 @dataclass
 class Neo4jConnection:
     bolt_uri: str
